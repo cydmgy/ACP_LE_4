@@ -1,0 +1,9 @@
+Student Number: 1
+Last Name: Magnaye
+First Name: Clyde
+Middle Initial: A
+Program: BSIT
+Age: 19
+Gender: Male
+Birthdate: 04/18/2006
+Contact Number: 09065539484

@@ -1,0 +1,9 @@
+Student Number: 2
+Last Name: Luther
+First Name: King
+Middle Initial: P
+Program: BSCE
+Age: 19
+Gender: Male
+Birthdate: 09/05/1996
+Contact Number: 0918392784
